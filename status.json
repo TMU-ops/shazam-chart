@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T13:58:27Z",
+  "checked_at": "2026-12-09T19:14:59Z",
   "fetch_ok": true,
   "source_used": "shazam_direct",
   "is_shazam": true,
@@ -8,7 +8,7 @@
   "stale": false,
   "attempts": "shazam_direct:ok(rows=200,date=9 December 2026,8352B) ua=1; ",
   "page_probe": "http_403,425B,chart_markup=false",
-  "run_url": "https://github.com/TMU-ops/shazam-chart/actions/runs/48318274376",
+  "run_url": "https://github.com/TMU-ops/shazam-chart/actions/runs/48383586028",
   "peak_window_start": "2026-12-03",
   "peak_window_end": "2026-12-09",
   "peak_window_days": 7,
