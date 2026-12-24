@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-23T12:34:11Z",
+  "checked_at": "2026-12-24T08:04:25Z",
   "fetch_ok": true,
   "source_used": "shazam_direct",
   "is_shazam": true,
-  "chart_date": "2026-12-23",
+  "chart_date": "2026-12-24",
   "age_days": 0,
   "stale": false,
-  "attempts": "shazam_direct:ok(rows=200,date=23 December 2026,8415B) ua=1; ",
-  "page_probe": "http_403,424B,chart_markup=false",
-  "run_url": "https://github.com/TMU-ops/shazam-chart/actions/runs/51333335003",
-  "peak_window_start": "2026-12-17",
-  "peak_window_end": "2026-12-23",
+  "attempts": "shazam_direct:ok(rows=200,date=24 December 2026,8337B) ua=1; ",
+  "page_probe": "http_403,425B,chart_markup=false",
+  "run_url": "https://github.com/TMU-ops/shazam-chart/actions/runs/51541735775",
+  "peak_window_start": "2026-12-18",
+  "peak_window_end": "2026-12-24",
   "peak_window_days": 7,
   "prev_window_days": 7,
-  "peaks_songs": 280
+  "peaks_songs": 281
 }
